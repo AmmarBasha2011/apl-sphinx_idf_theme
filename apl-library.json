@@ -1,0 +1,20 @@
+{
+  "name": "sphinx_idf_theme",
+  "package": "sphinx-idf-theme",
+  "version": "1.0.0",
+  "title": "مكتبة sphinx_idf_theme — مكتبة sphinx_idf_theme للغة APL للغة APL",
+  "description": "مكتبة sphinx_idf_theme للغة APL. كلمات عربية للغة APL تلف حزمة sphinx_idf_theme.",
+  "entry": "sphinx_idf_theme_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sphinx-idf-theme"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sphinx_idf_theme"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sphinx_idf_theme"
+}
